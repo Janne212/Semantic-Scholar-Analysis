@@ -1,0 +1,11 @@
+# Secrets
+.env
+
+# Môi trường / cache
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+
+# Data quá lớn cho GitHub (~8 GB)
+data/
