@@ -1,0 +1,233 @@
+﻿topic,topic_name,T,model,prob,rank,chosen
+0,Xe tự hành và giao thông,8,Logistic regression,0.1768640606699324,29,False
+1,Tăng tốc suy luận và phần cứng AI,8,Logistic regression,0.4365655781497714,5,False
+2,Phân loại bằng học máy và giải thích (SHAP),8,Logistic regression,0.2913682681250661,13,False
+3,AI trong giáo dục,8,Logistic regression,0.0184046749408656,54,False
+4,Ứng dụng nhận dạng thời gian thực,8,Logistic regression,0.3316783404785787,11,False
+5,Phân tích phần tử hữu hạn,8,Logistic regression,0.013980194620216659,55,False
+6,Điện tử công suất và bộ biến đổi,8,Logistic regression,0.09754540798597262,38,False
+7,Lý thuyết học máy và thống kê,8,Logistic regression,0.35867104557366125,9,False
+8,AI trong kinh tế và xã hội,8,Logistic regression,0.0013912952054587952,58,False
+9,Chuỗi cung ứng,8,Logistic regression,0.5095373899285572,3,False
+10,Dự báo chuỗi thời gian,8,Logistic regression,0.15874660933407353,33,False
+11,Xử lý tín hiệu,8,Logistic regression,0.17174556650211026,30,False
+12,Quản lý xây dựng và phát triển bền vững,8,Logistic regression,0.010640233049156298,56,False
+13,Bê tông và vật liệu composite,8,Logistic regression,0.06734203500740914,44,False
+14,Bảo mật và blockchain,8,Logistic regression,0.24733736298518683,19,False
+15,Mô hình ngôn ngữ lớn (LLM),8,Logistic regression,0.06158690550949797,47,False
+16,Phát hiện đối tượng và phân đoạn ảnh,8,Logistic regression,0.21237088894158324,23,False
+17,Chấp nhận công nghệ,8,Logistic regression,0.21020758448140142,24,False
+18,Chuyển đổi số,8,Logistic regression,0.02818284658566358,51,False
+19,Điện toán biên và đám mây,8,Logistic regression,0.2727108559487264,15,False
+20,Thuật toán và tính toán hiệu quả,8,Logistic regression,0.3806872483001259,7,False
+21,Học tăng cường,8,Logistic regression,0.261590328429854,17,False
+22,GIS và đánh giá rủi ro thiên tai,8,Logistic regression,0.10444324261846306,36,False
+23,Tác tử LLM (AI agents),8,Logistic regression,0.27425801086227974,14,False
+24,Phương pháp số và phương trình vi phân,8,Logistic regression,0.24190065471543495,20,False
+25,Học đa phương thức,8,Logistic regression,0.08298863340754743,40,False
+26,Ứng dụng học máy để dự đoán,8,Logistic regression,0.025868451627755838,53,False
+27,Mô hình thị giác – ngôn ngữ,8,Logistic regression,0.2013755695582407,25,False
+28,Truyền thông không dây,8,Logistic regression,0.3189924220282123,12,False
+29,Phát hiện xâm nhập và bất thường,8,Logistic regression,0.19764899128481525,27,False
+30,Thiết kế anten,8,Logistic regression,0.366191128674005,8,False
+31,Y học lâm sàng,8,Logistic regression,0.06510560960032885,46,False
+32,Phương pháp dạy học,8,Logistic regression,0.09008342583681285,39,False
+33,Động lực học chất lưu,8,Logistic regression,0.07392616085948936,41,False
+34,"Hợp kim, lớp phủ và chống mài mòn",8,Logistic regression,0.03728614148430422,50,False
+35,Học sâu cho chẩn đoán y tế,8,Logistic regression,0.07022545939665575,43,False
+37,Vật liệu năng lượng và điện hóa,8,Logistic regression,0.0033459191528976396,57,False
+38,Thuật toán tối ưu (metaheuristic),8,Logistic regression,0.10542099442463927,35,False
+39,Hệ thống thông tin quản lý,8,Logistic regression,0.2617114249432904,16,False
+40,Năng lượng tái tạo và lưới điện,8,Logistic regression,0.0395249679520802,49,False
+42,Thuật toán đồ thị và độ phức tạp,8,Logistic regression,0.35855718349296867,10,False
+43,Pin lithium,8,Logistic regression,0.2498687319463035,18,False
+44,Sản xuất bồi đắp (in 3D),8,Logistic regression,0.16391312372004826,32,False
+45,Mạng xã hội và tương tác số,8,Logistic regression,0.10285843769294319,37,False
+46,IoT và giám sát thời gian thực,8,Logistic regression,0.1999738621421288,26,False
+47,Robot và tương tác người – robot,8,Logistic regression,0.22906318811708595,22,False
+48,Tái tạo 3D và sinh ảnh,8,Logistic regression,0.18939295753115104,28,False
+49,Ra quyết định đa tiêu chí,8,Logistic regression,0.23379547360908165,21,False
+50,Hợp nhất đặc trưng đa tỷ lệ,8,Logistic regression,0.1651962275156405,31,False
+51,RAG và đồ thị tri thức,8,Logistic regression,0.3834165072675181,6,False
+52,Truyền nhiệt và làm mát,8,Logistic regression,0.05874955725809987,48,False
+53,Mạng nơ-ron,8,Logistic regression,0.07370838778116916,42,False
+54,Dầu khí và hydro,8,Logistic regression,0.0275534102025497,52,False
+55,Quang học và laser,8,Logistic regression,0.06630624034780103,45,False
+56,Đánh giá LLM và LLM cho lập trình,8,Logistic regression,0.5340003708319121,1,False
+57,Tính toán lượng tử,8,Logistic regression,0.5036465584221791,4,False
+58,Học liên kết (federated learning),8,Logistic regression,0.5126923847166285,2,False
+59,Điều khiển hệ thống,8,Logistic regression,0.10909039046098105,34,False
+0,Xe tự hành và giao thông,8,Baseline,0.8206511755170056,51,True
+1,Tăng tốc suy luận và phần cứng AI,8,Baseline,1.0105556154152127,26,True
+2,Phân loại bằng học máy và giải thích (SHAP),8,Baseline,1.1749052639974555,9,True
+3,AI trong giáo dục,8,Baseline,0.7744248416556435,55,True
+4,Ứng dụng nhận dạng thời gian thực,8,Baseline,0.875273044948601,46,True
+5,Phân tích phần tử hữu hạn,8,Baseline,1.069419909945478,17,True
+6,Điện tử công suất và bộ biến đổi,8,Baseline,1.0088951613908541,27,True
+7,Lý thuyết học máy và thống kê,8,Baseline,1.5097725419659773,2,True
+8,AI trong kinh tế và xã hội,8,Baseline,0.8717640553529123,47,True
+9,Chuỗi cung ứng,8,Baseline,0.9757044602983717,39,True
+10,Dự báo chuỗi thời gian,8,Baseline,1.0258844304531887,23,True
+11,Xử lý tín hiệu,8,Baseline,1.32274501838616,5,True
+12,Quản lý xây dựng và phát triển bền vững,8,Baseline,0.8442806032719651,50,True
+13,Bê tông và vật liệu composite,8,Baseline,1.0626075439821847,18,True
+14,Bảo mật và blockchain,8,Baseline,0.8587150735471651,49,True
+15,Mô hình ngôn ngữ lớn (LLM),8,Baseline,0.9569455480992475,42,True
+16,Phát hiện đối tượng và phân đoạn ảnh,8,Baseline,1.1344631655417117,12,True
+17,Chấp nhận công nghệ,8,Baseline,1.0050508421913071,29,True
+18,Chuyển đổi số,8,Baseline,0.8073993442662534,53,True
+19,Điện toán biên và đám mây,8,Baseline,0.9783270626154205,37,True
+20,Thuật toán và tính toán hiệu quả,8,Baseline,0.867606250130089,48,True
+21,Học tăng cường,8,Baseline,1.0223262707096001,24,True
+22,GIS và đánh giá rủi ro thiên tai,8,Baseline,1.0999817266923564,15,True
+23,Tác tử LLM (AI agents),8,Baseline,1.1528135236026058,11,True
+24,Phương pháp số và phương trình vi phân,8,Baseline,1.0008685856851034,32,True
+25,Học đa phương thức,8,Baseline,1.0416388254673232,20,True
+26,Ứng dụng học máy để dự đoán,8,Baseline,0.9545630714086977,43,True
+27,Mô hình thị giác – ngôn ngữ,8,Baseline,1.1057005329272394,13,True
+28,Truyền thông không dây,8,Baseline,1.0832726415914427,16,True
+29,Phát hiện xâm nhập và bất thường,8,Baseline,0.9781956206225311,38,True
+30,Thiết kế anten,8,Baseline,1.3856786575519633,4,True
+31,Y học lâm sàng,8,Baseline,0.792925636341278,54,True
+32,Phương pháp dạy học,8,Baseline,0.7364767615654989,58,True
+33,Động lực học chất lưu,8,Baseline,0.8143356596374431,52,True
+34,"Hợp kim, lớp phủ và chống mài mòn",8,Baseline,1.1619205779997037,10,True
+35,Học sâu cho chẩn đoán y tế,8,Baseline,1.018640007552085,25,True
+37,Vật liệu năng lượng và điện hóa,8,Baseline,1.102104135898599,14,True
+38,Thuật toán tối ưu (metaheuristic),8,Baseline,1.007520105261902,28,True
+39,Hệ thống thông tin quản lý,8,Baseline,0.7447649714217711,57,True
+40,Năng lượng tái tạo và lưới điện,8,Baseline,0.9367071002410431,45,True
+42,Thuật toán đồ thị và độ phức tạp,8,Baseline,1.2316228496919523,6,True
+43,Pin lithium,8,Baseline,0.9828557553849931,35,True
+44,Sản xuất bồi đắp (in 3D),8,Baseline,0.9906895314568263,33,True
+45,Mạng xã hội và tương tác số,8,Baseline,0.7618336756510243,56,True
+46,IoT và giám sát thời gian thực,8,Baseline,1.0015639234148515,31,True
+47,Robot và tương tác người – robot,8,Baseline,1.1930454885802049,8,True
+48,Tái tạo 3D và sinh ảnh,8,Baseline,1.0032365820554376,30,True
+49,Ra quyết định đa tiêu chí,8,Baseline,0.9863131547100477,34,True
+50,Hợp nhất đặc trưng đa tỷ lệ,8,Baseline,1.2078502207672155,7,True
+51,RAG và đồ thị tri thức,8,Baseline,1.0615860626688187,19,True
+52,Truyền nhiệt và làm mát,8,Baseline,0.9799031820170134,36,True
+53,Mạng nơ-ron,8,Baseline,0.9613456961261481,40,True
+54,Dầu khí và hydro,8,Baseline,0.9582700146993853,41,True
+55,Quang học và laser,8,Baseline,1.4481842806942855,3,True
+56,Đánh giá LLM và LLM cho lập trình,8,Baseline,1.8883983812862737,1,True
+57,Tính toán lượng tử,8,Baseline,0.9387531856091689,44,True
+58,Học liên kết (federated learning),8,Baseline,1.0380312247157597,21,True
+59,Điều khiển hệ thống,8,Baseline,1.0352975812605616,22,True
+0,Xe tự hành và giao thông,11,Logistic regression,0.20247429231667838,23,False
+1,Tăng tốc suy luận và phần cứng AI,11,Logistic regression,0.34743905874702713,10,False
+2,Phân loại bằng học máy và giải thích (SHAP),11,Logistic regression,0.1867438075781958,25,False
+3,AI trong giáo dục,11,Logistic regression,0.035556979375062116,51,False
+4,Ứng dụng nhận dạng thời gian thực,11,Logistic regression,0.44416702877110353,6,False
+5,Phân tích phần tử hữu hạn,11,Logistic regression,0.009758847540259762,56,False
+6,Điện tử công suất và bộ biến đổi,11,Logistic regression,0.09484873216990751,38,False
+7,Lý thuyết học máy và thống kê,11,Logistic regression,0.04067431269412032,48,False
+8,AI trong kinh tế và xã hội,11,Logistic regression,0.0010212651761506133,58,False
+9,Chuỗi cung ứng,11,Logistic regression,0.5494694524625972,1,False
+10,Dự báo chuỗi thời gian,11,Logistic regression,0.19087177663587823,24,False
+11,Xử lý tín hiệu,11,Logistic regression,0.18565349387146857,26,False
+12,Quản lý xây dựng và phát triển bền vững,11,Logistic regression,0.024615129423889163,52,False
+13,Bê tông và vật liệu composite,11,Logistic regression,0.052169972580070466,46,False
+14,Bảo mật và blockchain,11,Logistic regression,0.349314935445573,9,False
+15,Mô hình ngôn ngữ lớn (LLM),11,Logistic regression,0.05418012546410527,45,False
+16,Phát hiện đối tượng và phân đoạn ảnh,11,Logistic regression,0.22241778693439213,21,False
+17,Chấp nhận công nghệ,11,Logistic regression,0.23074184619374796,18,False
+18,Chuyển đổi số,11,Logistic regression,0.06161160571938331,44,False
+19,Điện toán biên và đám mây,11,Logistic regression,0.33306554459430765,11,False
+20,Thuật toán và tính toán hiệu quả,11,Logistic regression,0.46842533369061706,4,False
+21,Học tăng cường,11,Logistic regression,0.2411310854676791,16,False
+22,GIS và đánh giá rủi ro thiên tai,11,Logistic regression,0.0881743339671597,42,False
+23,Tác tử LLM (AI agents),11,Logistic regression,0.12928563109707863,36,False
+24,Phương pháp số và phương trình vi phân,11,Logistic regression,0.2286804278962947,19,False
+25,Học đa phương thức,11,Logistic regression,0.10572440181475135,37,False
+26,Ứng dụng học máy để dự đoán,11,Logistic regression,0.03764169203474252,50,False
+27,Mô hình thị giác – ngôn ngữ,11,Logistic regression,0.09421126101193636,40,False
+28,Truyền thông không dây,11,Logistic regression,0.3299391277493021,12,False
+29,Phát hiện xâm nhập và bất thường,11,Logistic regression,0.23642113701126907,17,False
+30,Thiết kế anten,11,Logistic regression,0.45069581855373736,5,False
+31,Y học lâm sàng,11,Logistic regression,0.01842354351580201,54,False
+32,Phương pháp dạy học,11,Logistic regression,0.20580324889521484,22,False
+33,Động lực học chất lưu,11,Logistic regression,0.09438156866183402,39,False
+34,"Hợp kim, lớp phủ và chống mài mòn",11,Logistic regression,0.017187733655801705,55,False
+35,Học sâu cho chẩn đoán y tế,11,Logistic regression,0.14489839077576022,31,False
+37,Vật liệu năng lượng và điện hóa,11,Logistic regression,0.0022171652265603045,57,False
+38,Thuật toán tối ưu (metaheuristic),11,Logistic regression,0.13618830606312066,34,False
+39,Hệ thống thông tin quản lý,11,Logistic regression,0.35615359763270765,8,False
+40,Năng lượng tái tạo và lưới điện,11,Logistic regression,0.04407317176580215,47,False
+42,Thuật toán đồ thị và độ phức tạp,11,Logistic regression,0.17887399554749817,27,False
+43,Pin lithium,11,Logistic regression,0.2958213096933568,13,False
+44,Sản xuất bồi đắp (in 3D),11,Logistic regression,0.17260988296056562,29,False
+45,Mạng xã hội và tương tác số,11,Logistic regression,0.17341671881040369,28,False
+46,IoT và giám sát thời gian thực,11,Logistic regression,0.25823401677882135,15,False
+47,Robot và tương tác người – robot,11,Logistic regression,0.13849771978831796,32,False
+48,Tái tạo 3D và sinh ảnh,11,Logistic regression,0.13783259302614814,33,False
+49,Ra quyết định đa tiêu chí,11,Logistic regression,0.2610762464952852,14,False
+50,Hợp nhất đặc trưng đa tỷ lệ,11,Logistic regression,0.22611502963331065,20,False
+51,RAG và đồ thị tri thức,11,Logistic regression,0.3630939499133317,7,False
+52,Truyền nhiệt và làm mát,11,Logistic regression,0.03877251627659869,49,False
+53,Mạng nơ-ron,11,Logistic regression,0.08481390927688183,43,False
+54,Dầu khí và hydro,11,Logistic regression,0.02188804585401274,53,False
+55,Quang học và laser,11,Logistic regression,0.1664414940060821,30,False
+56,Đánh giá LLM và LLM cho lập trình,11,Logistic regression,0.09317983764375296,41,False
+57,Tính toán lượng tử,11,Logistic regression,0.5132695448190673,2,False
+58,Học liên kết (federated learning),11,Logistic regression,0.49761231539403133,3,False
+59,Điều khiển hệ thống,11,Logistic regression,0.13273048297820386,35,False
+0,Xe tự hành và giao thông,11,Baseline,0.9602587206537269,29,True
+1,Tăng tốc suy luận và phần cứng AI,11,Baseline,1.0727150948682647,17,True
+2,Phân loại bằng học máy và giải thích (SHAP),11,Baseline,0.7820160971858913,52,True
+3,AI trong giáo dục,11,Baseline,1.2043850578988926,7,True
+4,Ứng dụng nhận dạng thời gian thực,11,Baseline,0.7240677956054424,56,True
+5,Phân tích phần tử hữu hạn,11,Baseline,1.0013261547701937,23,True
+6,Điện tử công suất và bộ biến đổi,11,Baseline,0.5454573310262978,58,True
+7,Lý thuyết học máy và thống kê,11,Baseline,1.3352226757174175,4,True
+8,AI trong kinh tế và xã hội,11,Baseline,1.0671603327312007,18,True
+9,Chuỗi cung ứng,11,Baseline,0.916024985439166,39,True
+10,Dự báo chuỗi thời gian,11,Baseline,0.849109972913309,44,True
+11,Xử lý tín hiệu,11,Baseline,0.9354264830865542,36,True
+12,Quản lý xây dựng và phát triển bền vững,11,Baseline,0.9392452766686763,33,True
+13,Bê tông và vật liệu composite,11,Baseline,1.0351857037941556,20,True
+14,Bảo mật và blockchain,11,Baseline,0.9358519417116381,35,True
+15,Mô hình ngôn ngữ lớn (LLM),11,Baseline,0.9361851941165721,34,True
+16,Phát hiện đối tượng và phân đoạn ảnh,11,Baseline,0.8860062878754467,41,True
+17,Chấp nhận công nghệ,11,Baseline,0.8132090688306527,50,True
+18,Chuyển đổi số,11,Baseline,0.8822756376385136,42,True
+19,Điện toán biên và đám mây,11,Baseline,0.7455846156736674,55,True
+20,Thuật toán và tính toán hiệu quả,11,Baseline,0.8657116548541455,43,True
+21,Học tăng cường,11,Baseline,0.9836186790289064,27,True
+22,GIS và đánh giá rủi ro thiên tai,11,Baseline,1.084830525034245,16,True
+23,Tác tử LLM (AI agents),11,Baseline,1.1536872944865726,11,True
+24,Phương pháp số và phương trình vi phân,11,Baseline,1.1199738443913003,14,True
+25,Học đa phương thức,11,Baseline,1.0513845698291318,19,True
+26,Ứng dụng học máy để dự đoán,11,Baseline,0.9410406623323508,32,True
+27,Mô hình thị giác – ngôn ngữ,11,Baseline,1.4416006092578058,1,True
+28,Truyền thông không dây,11,Baseline,0.829086701681473,47,True
+29,Phát hiện xâm nhập và bất thường,11,Baseline,0.819444076388478,48,True
+30,Thiết kế anten,11,Baseline,0.7521510134097837,54,True
+31,Y học lâm sàng,11,Baseline,0.9987591519042573,24,True
+32,Phương pháp dạy học,11,Baseline,0.9791637559223205,28,True
+33,Động lực học chất lưu,11,Baseline,1.1359826805821067,13,True
+34,"Hợp kim, lớp phủ và chống mài mòn",11,Baseline,1.2137060242558675,6,True
+35,Học sâu cho chẩn đoán y tế,11,Baseline,0.6906179921259934,57,True
+37,Vật liệu năng lượng và điện hóa,11,Baseline,1.160298673530181,10,True
+38,Thuật toán tối ưu (metaheuristic),11,Baseline,1.0046680728575814,21,True
+39,Hệ thống thông tin quản lý,11,Baseline,0.8169508751985152,49,True
+40,Năng lượng tái tạo và lưới điện,11,Baseline,0.844020481948951,46,True
+42,Thuật toán đồ thị và độ phức tạp,11,Baseline,1.4299508258818263,2,True
+43,Pin lithium,11,Baseline,1.1633333242700594,9,True
+44,Sản xuất bồi đắp (in 3D),11,Baseline,0.9977193917365111,25,True
+45,Mạng xã hội và tương tác số,11,Baseline,0.9597849986866718,30,True
+46,IoT và giám sát thời gian thực,11,Baseline,0.7632177173157161,53,True
+47,Robot và tương tác người – robot,11,Baseline,0.9293865502046516,37,True
+48,Tái tạo 3D và sinh ảnh,11,Baseline,1.235422943874545,5,True
+49,Ra quyết định đa tiêu chí,11,Baseline,0.9239073103454997,38,True
+50,Hợp nhất đặc trưng đa tỷ lệ,11,Baseline,0.8488268065702465,45,True
+51,RAG và đồ thị tri thức,11,Baseline,0.9139808217675675,40,True
+52,Truyền nhiệt và làm mát,11,Baseline,1.0945556782800865,15,True
+53,Mạng nơ-ron,11,Baseline,0.9413337653374332,31,True
+54,Dầu khí và hydro,11,Baseline,1.1653108214215613,8,True
+55,Quang học và laser,11,Baseline,1.1462328516511557,12,True
+56,Đánh giá LLM và LLM cho lập trình,11,Baseline,1.3807272565428914,3,True
+57,Tính toán lượng tử,11,Baseline,0.99348275826616,26,True
+58,Học liên kết (federated learning),11,Baseline,0.7940816089120313,51,True
+59,Điều khiển hệ thống,11,Baseline,1.0029240398530093,22,True
