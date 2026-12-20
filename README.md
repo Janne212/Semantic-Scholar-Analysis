@@ -89,9 +89,7 @@ Dữ liệu (~8 GB) không đưa lên GitHub mà được đưa lên Kaggle, g�
 
 ```
 data/
-├── 2026_CS_engineering_research_papers.csv   File final mà notebook 2–5 và dashboard đọc
-├── papers_sample.parquet
-└── papers.tgz                                Bản nén các file parquet theo tháng (YYYY-MM_<nguồn>.parquet)
+└── 2026_CS_engineering_research_papers.csv   File final mà notebook 2–5 và dashboard đọc
 ```
 
 Muốn tự xử lý lại từ dữ liệu thô thì tải bộ dữ liệu thô, hoặc cào lại từ đầu bằng crawler (chạy từ thư mục gốc của repo):
