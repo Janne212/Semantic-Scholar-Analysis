@@ -1,5 +1,4 @@
 # Dashboard: xu thế và dự đoán chủ đề nghiên cứu CS & Engineering 2026
-# Chạy: streamlit run 6_dashboard.py
 
 from pathlib import Path
 

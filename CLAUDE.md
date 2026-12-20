@@ -141,7 +141,7 @@ Tạo file hoặc folder mới phải theo các quy tắc dưới đây. Nếu t
 - Chạy crawler từ thư mục gốc của repo: `python -m crawler.<script>`, vì các script import theo package `crawler.common`. Không đổi tên `crawler/`.
 - Notebook không dùng đường dẫn tuyệt đối. Ô đầu tiên khai báo `ROOT = Path.cwd().parent`, `DATA = ROOT / "data" / "processed"`, `OUT = ROOT / "outputs"`; trên Colab chỉ cần đổi `ROOT`.
 - Notebook sau chỉ đọc file mà notebook trước ghi vào `outputs/`; không truyền dữ liệu qua biến giữa các notebook.
-- `random_state = 42` cho UMAP và mọi mô hình. Embedding chỉ tính một lần, các lần sau đọc lại `embeddings.npy`.
+- `random_state = 42` cho mọi mô hình.
 - Chỉ dùng một file `requirements.txt` ở thư mục gốc (crawler + notebook + dashboard), có ghi phiên bản cụ thể.
-- File lớn (`data/`, `embeddings.npy`, `models/`, parquet > 50 MB) không commit, mà đưa lên Kaggle cùng dataset.
+- File lớn (`data/`, parquet > 50 MB) không commit, mà đưa lên Kaggle cùng dataset.
 - Văn bản trong repo (README, markdown trong notebook, nhãn trên dashboard) viết bằng tiếng Việt.
