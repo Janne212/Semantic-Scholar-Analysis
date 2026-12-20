@@ -12,49 +12,44 @@ Dự án gồm 4 giai đoạn:
 ## Cấu trúc repo
 
 ```
-├── crawler/            Script thu thập dữ liệu và xây dựng dataset
-├── notebooks/          Notebook phân tích, dự đoán, demo và dashboard
-├── outputs/            Kết quả các notebook ghi ra (dashboard đọc từ đây)
-├── reports/figures/    Hình dùng trong báo cáo
-├── data/               Dữ liệu (không có trên GitHub, xem mục Dữ liệu)
-└── requirements.txt
+Semantic-Scholar-Analysis/
+├── crawler/                          Thu thập dữ liệu và xây dựng dataset
+│   ├── common.py                     Cấu hình chung, HTTP client có giới hạn tốc độ, đọc/ghi JSONL
+│   ├── crawl_s2.py                   Cào Semantic Scholar (bulk search), tự chạy tiếp khi bị gián đoạn
+│   ├── crawl_arxiv.py                Cào arXiv cs*/eess*, rồi tra lại từng bài trên Semantic Scholar
+│   ├── check_coverage.py             Đo tỷ lệ bài arXiv có trên Semantic Scholar
+│   ├── build_dataset.py              Chuẩn hóa → loại bài thiếu trường → lọc phạm vi → khử trùng lặp
+│   └── .env.example                  Mẫu file .env (API key Semantic Scholar, email liên hệ arXiv)
+│
+├── notebooks/
+│   ├── 1_data_understanding.ipynb    Định nghĩa cột, kiểm tra dữ liệu; ghép parquet thành file CSV final
+│   ├── 2_EDA.ipynb                   Phân tích khám phá; quy tắc loại bài spam / không phải nghiên cứu
+│   ├── 3_clustering.ipynb            Gom chủ đề: TF-IDF → SVD → chọn K → MiniBatchKMeans
+│   ├── 4_trend.ipynb                 Tỷ trọng theo tháng, tính G và C, chia 4 nhóm chủ đề
+│   ├── 5_predict.ipynb               Baseline vs logistic regression, backtest 08/2026, dự đoán 11/2026
+│   ├── demo.ipynb                    Chạy lại 3 → 4 → 5 trên file CSV mới rồi mở dashboard
+│   └── 6_dashboard.py                Dashboard Streamlit
+│
+├── outputs/                          Kết quả notebook ghi ra, dashboard đọc từ đây
+│   ├── clusters.csv                  Cụm của từng bài (3_clustering)
+│   ├── cluster_info.csv              Kích thước, từ khóa, tiêu đề mẫu của từng cụm (3_clustering)
+│   ├── k_selection.csv               Silhouette, inertia theo số cụm K (3_clustering)
+│   ├── topic_month.csv               Số bài, tỷ trọng, thứ hạng của chủ đề theo tháng (4_trend)
+│   ├── topic_summary.csv             Từ khóa, G, C, nhóm của từng chủ đề (4_trend)
+│   ├── topic_top_papers.csv          10 bài được trích dẫn nhiều nhất mỗi chủ đề (4_trend)
+│   ├── predictions.csv               Xác suất và thứ hạng dự đoán của từng chủ đề (5_predict)
+│   ├── backtest.csv                  P@R, AP so với mức ngẫu nhiên (5_predict)
+│   └── demo/                         Kết quả của demo.ipynb (không có trên GitHub)
+│
+├── reports/
+│   └── figures/
+│       ├── bon_nhom_chu_de.png       Biểu đồ 4 nhóm chủ đề (4_trend)
+│       └── backtest_share.png        Tỷ trọng thật của các chủ đề được dự đoán (5_predict)
+│
+├── data/                             Dữ liệu (không có trên GitHub, xem mục Dữ liệu)
+├── requirements.txt
+└── README.md
 ```
-
-### `crawler/`
-
-| File | Việc làm |
-|---|---|
-| `common.py` | Cấu hình chung (khoảng tháng, lĩnh vực, cỡ mẫu, `SEED=42`), HTTP client có giới hạn tốc độ và tự thử lại, tiện ích đọc/ghi JSONL |
-| `crawl_s2.py` | Cào Semantic Scholar bulk search; tự chạy tiếp khi bị gián đoạn; `--probe` để xem số bài mỗi tháng |
-| `crawl_arxiv.py` | Cào arXiv `cs*`/`eess*`, rồi tra lại từng bài trên Semantic Scholar |
-| `check_coverage.py` | Đo tỷ lệ bài arXiv có trên Semantic Scholar |
-| `build_dataset.py` | Chuẩn hóa → loại bài thiếu trường → lọc phạm vi → khử trùng lặp → ghi parquet theo tháng |
-| `.env.example` | Mẫu file `.env` (`SemanticScholar_API_KEY`, `ARXIV_CONTACT`) |
-
-### `notebooks/`
-
-| Notebook | Nội dung | Kết quả ghi ra |
-|---|---|---|
-| `1_data_understanding.ipynb` | Định nghĩa các cột, kiểm tra thiếu dữ liệu, trùng lặp, giá trị bất thường; ghép các file parquet thành file CSV final | `2026_CS_engineering_research_papers.csv` |
-| `2_EDA.ipynb` | Phân tích khám phá; quy tắc loại bài spam, không phải nghiên cứu, không phải tiếng Anh | `reports/figures/2_*.png` |
-| `3_clustering.ipynb` | Gom chủ đề: TF-IDF → SVD → chọn số cụm K → MiniBatchKMeans; từ khóa và bài tiêu biểu mỗi cụm | `clusters.csv`, `cluster_info.csv`, `k_selection.csv` |
-| `4_trend.ipynb` | Đặt tên chủ đề, tính tỷ trọng theo tháng, độ tăng trưởng **G**, mức trích dẫn **C**, chia 4 nhóm | `topic_month.csv`, `topic_summary.csv`, `topic_top_papers.csv`, `bon_nhom_chu_de.png` |
-| `5_predict.ipynb` | So sánh baseline với logistic regression, backtest tại 08/2026 (P@R, AP), dự đoán tại 11/2026 | `predictions.csv`, `backtest.csv`, `backtest_share.png` |
-| `demo.ipynb` | Chạy lại notebook 3 → 4 → 5 trên một file CSV bất kỳ rồi mở dashboard với kết quả mới | `outputs/demo/` |
-| `6_dashboard.py` | Dashboard Streamlit | — |
-
-### `outputs/`
-
-| File | Cột chính |
-|---|---|
-| `clusters.csv` | paperId, cluster, title_only |
-| `cluster_info.csv` | cluster, size, keywords, sample_titles, title_only_share |
-| `k_selection.csv` | K, silhouette, inertia |
-| `topic_month.csv` | topic, topic_name, month, n, share, rank |
-| `topic_summary.csv` | topic, topic_name, keywords, G, trend, C, group, top10_share, flag |
-| `topic_top_papers.csv` | topic, topic_name, paperId, title, month, citationCount, url |
-| `predictions.csv` | topic, topic_name, T, model, prob, rank, chosen |
-| `backtest.csv` | model, P@R, AP, random_baseline |
 
 ## Phương pháp
 
