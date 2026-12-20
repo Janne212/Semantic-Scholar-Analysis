@@ -9,3 +9,6 @@ __pycache__/
 
 # Data quá lớn cho GitHub (~8 GB)
 data/
+
+# Kết quả của demo.ipynb, ghi lại mỗi lần chạy
+outputs/demo/
