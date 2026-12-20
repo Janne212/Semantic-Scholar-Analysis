@@ -83,7 +83,14 @@ Muốn chạy crawler thì chép `crawler/.env.example` thành `.env` rồi đi�
 
 ## Dữ liệu
 
-Dữ liệu (~8 GB) không đưa lên GitHub mà được đưa lên Kaggle: [2026 CS and Engineering Research Papers Dataset](https://www.kaggle.com/datasets/ththuytrangphan/2026-cs-and-engineering-research-papers-dataset). Tải về rồi đặt vào thư mục `data/`:
+Dữ liệu (~8 GB) không đưa lên GitHub mà được đưa lên Kaggle, gồm 2 bộ:
+
+| Bộ dữ liệu | Nội dung |
+|---|---|
+| [2026 CS and Engineering Research Papers Dataset](https://www.kaggle.com/datasets/ththuytrangphan/2026-cs-and-engineering-research-papers-dataset) | Dữ liệu đã xử lý và ghép thành file final; notebook và dashboard dùng bộ này |
+| [Semantic Scholar and arXiv](https://www.kaggle.com/datasets/ththuytrangphan/semantic-scholar-and-arxiv) | Dữ liệu thô vừa cào từ Semantic Scholar và arXiv, chưa ghép và chưa xử lý |
+
+Để chạy notebook và dashboard, tải bộ đã xử lý về rồi đặt vào thư mục `data/`:
 
 ```
 data/
@@ -92,7 +99,7 @@ data/
 └── papers.tgz                                Bản nén các file parquet theo tháng (YYYY-MM_<nguồn>.parquet)
 ```
 
-Muốn tự tạo lại dữ liệu từ đầu thì chạy crawler từ thư mục gốc của repo:
+Muốn tự xử lý lại từ dữ liệu thô thì tải bộ dữ liệu thô, hoặc cào lại từ đầu bằng crawler (chạy từ thư mục gốc của repo):
 
 ```bash
 python -m crawler.crawl_s2
