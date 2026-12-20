@@ -83,7 +83,7 @@ Muốn chạy crawler thì chép `crawler/.env.example` thành `.env` rồi đi�
 
 ## Dữ liệu
 
-Dữ liệu (~8 GB) không đưa lên GitHub mà được đưa lên Kaggle. Tải về rồi đặt vào thư mục `data/`:
+Dữ liệu (~8 GB) không đưa lên GitHub mà được đưa lên Kaggle: [2026 CS and Engineering Research Papers Dataset](https://www.kaggle.com/datasets/ththuytrangphan/2026-cs-and-engineering-research-papers-dataset). Tải về rồi đặt vào thư mục `data/`:
 
 ```
 data/
